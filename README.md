@@ -3,7 +3,7 @@
 A dedicated macOS desktop workspace for composing, auditioning, analyzing, and engraving scores written in [Carmen](https://github.com/francescofarina/carmen-lang).
 
 - **Platform:** Apple silicon Macs (`arm64`), macOS 14 (Sonoma) or later
-- **Engine:** Embedded Carmen `0.14.4`
+- For the embedded engine version and commit, see the release notes or About Carmen Studio.
 - **Website & Guide:** [carmen-lang.org/studio](https://carmen-lang.org/studio)
 
 This repository distributes **compiled macOS preview binaries and release notes only**. The Studio desktop application source remains proprietary; the embedded Carmen language engine and CLI are open source under MIT / Apache-2.0.
@@ -12,18 +12,14 @@ This repository distributes **compiled macOS preview binaries and release notes 
 
 ## Download & Install
 
-### Option 1 — Direct Download
+### Direct download
 
-Download the latest archive from [GitHub Releases](https://github.com/francescofarina/carmen-studio/releases/latest):
+[Download the latest preview for Apple silicon](https://github.com/francescofarina/carmen-studio/releases/latest/download/Carmen-Studio-Preview-arm64.zip). Check its SHA-256 against the [release notes](https://github.com/francescofarina/carmen-studio/releases/latest), then unzip the archive and drag Carmen Studio.app to Applications.
 
-- [Carmen Studio 0.1 Preview 4 (`Carmen-Studio-Preview-arm64.zip`)](https://github.com/francescofarina/carmen-studio/releases/download/v0.1.0-preview.4/Carmen-Studio-Preview-arm64.zip)
-
-Unzip the archive and drag **Carmen Studio.app** to **Applications**.
-
-### Option 2 — Homebrew
+### Homebrew
 
 ```sh
-brew install --cask francescofarina/tap/carmen-studio
+brew install --cask carmen-lang/tap/carmen-studio
 ```
 
 ---
