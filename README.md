@@ -37,15 +37,17 @@ Preview builds are distributed without a paid Apple Developer ID certificate. If
 
 ---
 
-## Optional Notation Support (LilyPond)
+## Optional LilyPond engraving
 
-Carmen Studio works offline for editing, piano roll inspection, 3D Harmonic Space, playback, MIDI, and MusicXML export. For engraved score previews and PDF part extraction, install LilyPond separately and select it via **Notation → Choose LilyPond…** (or **Carmen Studio → Settings…**):
+Studio works offline for editing, piano roll inspection, 3D Harmonic Space, playback, MIDI and MusicXML export. To save the built-in Instant notation preview, choose **File → Print… → PDF → Save as PDF**.
+
+Studio does not include or install LilyPond. If you want LilyPond engraving, install it separately:
 
 ```sh
 brew install lilypond
 ```
 
-Or download an official macOS package from [lilypond.org/download.html](https://lilypond.org/download.html).
+Or use the [official macOS download](https://lilypond.org/download.html). If Studio does not detect it, select `bin/lilypond` in **Carmen Studio → Settings → Notation → Choose LilyPond…**.
 
 ---
 
